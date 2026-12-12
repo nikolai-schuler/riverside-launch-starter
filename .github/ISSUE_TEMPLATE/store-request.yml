@@ -1,0 +1,35 @@
+name: Store request
+description: Ask the launch team for a decision, a fix or information
+title: "[Request] "
+labels: ["store-request"]
+body:
+  - type: dropdown
+    id: store
+    attributes:
+      label: Store
+      options:
+        - Riverside
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you need?
+      description: One request per issue. Say what happens if nobody acts.
+    validations:
+      required: true
+  - type: input
+    id: needed-by
+    attributes:
+      label: Needed by
+      placeholder: "For example: Thursday of week 4"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of request is it?
+      options:
+        - I need a decision
+        - Something is broken or missing
+        - I need information
+        - Other
