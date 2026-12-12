@@ -1,0 +1,21 @@
+id,date,channel,segment,rating,comment
+1,wk1,pop-up store,hiker,5,Staff knew everything about boots. Bought two pairs.
+2,wk1,pop-up store,family,3,Nice range but no kids sizes in rain jackets.
+3,wk1,email,runner,2,Waited 20 minutes to pay. Only one checkout open.
+4,wk1,pop-up store,hiker,4,Good prices. Fitting room was tiny.
+5,wk1,survey,family,2,Could not find parking anywhere near the store.
+6,wk2,pop-up store,climber,5,Finally a shop that stocks climbing chalk refills.
+7,wk2,email,runner,3,Returns took too long. I had to fill in a paper form.
+8,wk2,survey,hiker,4,Would like a repair service for boots.
+9,wk2,pop-up store,family,1,No changing table and the aisle was too narrow for a stroller.
+10,wk2,pop-up store,runner,5,The gait check was great and free.
+11,wk2,survey,climber,3,Opening hours too short on Sunday.
+12,wk3,email,hiker,2,The price online was lower than in the store.
+13,wk3,pop-up store,family,4,Kids loved the tent display.
+14,wk3,survey,runner,2,Card payment failed twice.
+15,wk3,pop-up store,hiker,5,Loyalty points were added without me asking. Nice.
+16,wk3,email,family,2,Nobody could tell me if the rain jacket was coming back in stock.
+17,wk3,survey,climber,4,Staff friendly but not many climbing shoes to try.
+18,wk3,pop-up store,runner,3,Queue again on Saturday. Second checkout opened late.
+19,wk3,survey,hiker,5,Clear signs. Found everything fast.
+20,wk3,email,family,3,Parking was full but the bus stop is close. Put that on the website.
